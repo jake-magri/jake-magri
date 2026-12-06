@@ -1,6 +1,6 @@
 <!-- GitHub profile README: jake-magri/jake-magri -->
 
-![Jake Magri | Business & Technology](https://capsule-render.vercel.app/api?type=waving&color=183D32&height=220&section=header&text=Jake%20Magri&fontSize=48&fontColor=F5F1E7&fontAlignY=35&desc=Business%20%26%20Technology&descSize=20&descAlignY=58)
+![Jake Magri | Business & Technology](https://capsule-render.vercel.app/api?type=waving&color=183D32&height=220&section=header&text=Jake%20Magri&fontSize=48&fontColor=F5F1E7&fontAlignY=35&desc=Business%20and%20Technology&descSize=20&descAlignY=58)
 
 <div align="center">
 
