@@ -63,6 +63,7 @@ Experience spanning enterprise AI and healthcare revenue cycle management, finan
 ![SQL Server](https://img.shields.io/badge/SQL_Server-A91D22?style=flat-square)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 **Cloud, AI & integrations**
 
